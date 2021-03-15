@@ -1,0 +1,32 @@
+# Welcome to the algs4 wiki!
+
+This wiki contains descriptions of my problem solving and questions from the Algorithms course.
+
+## Contents
+
+ - Algorithms
+	 - Algorithms, Part I
+		 - Week 1
+			 - Hello World
+			 - Union-Find
+			 - Percolation
+			 - Analysis of Algorithms
+		 - Week 2
+			 - Stacks and Queues
+			 - Deques and Randomized Queues
+			 - Elementary Sorts
+		 - Week 3
+			 - Mergesort
+			 - Collinear Points
+			 - Quicksort
+		 - Week 4
+			 - Priority Queues
+			 - 8 Puzzle
+			 - Elementary Symbol Tables
+		 - Week 5
+			 - Balanced Search Trees
+			 - Kd-Trees
+		 - Week 6
+			 - Hash Tables
+	 - Algorithms, Part II
+		 - In progress...
