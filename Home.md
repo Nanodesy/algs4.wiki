@@ -7,7 +7,7 @@ This wiki contains descriptions of my problem solving and questions from the Alg
  - Algorithms
 	 - Algorithms, Part I
 		 - Week 1
-			 - Hello World
+			 - [Hello World](https://github.com/Nanodesy/algs4/wiki/Hello,-World)
 			 - Union-Find
 			 - Percolation
 			 - Analysis of Algorithms
