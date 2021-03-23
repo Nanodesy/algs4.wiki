@@ -9,7 +9,7 @@ This wiki contains descriptions of my problem solving and questions from the Alg
 		 - Week 1
 			 - [Hello World](https://github.com/Nanodesy/algs4/wiki/Hello,-World)
 			 - [Union-Find](https://github.com/Nanodesy/algs4/wiki/Union-Find)
-			 - Percolation
+			 - [Percolation](https://github.com/Nanodesy/algs4/wiki/Percolation)
 			 - Analysis of Algorithms
 		 - Week 2
 			 - Stacks and Queues
