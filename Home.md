@@ -13,7 +13,7 @@ This wiki contains descriptions of my problem solving and questions from the Alg
 			 - [Analysis of Algorithms](https://github.com/Nanodesy/algs4/wiki/Analysis-of-Algorithms)
 		 - Week 2
 			 - [Stacks and Queues](https://github.com/Nanodesy/algs4/wiki/Stacks-and-Queues)
-			 - Deques and Randomized Queues
+			 - [Deques and Randomized Queues](https://github.com/Nanodesy/algs4/wiki/Deques-and-Randomized-Queues)
 			 - Elementary Sorts
 		 - Week 3
 			 - Mergesort
