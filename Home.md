@@ -12,7 +12,7 @@ This wiki contains descriptions of my problem solving and questions from the Alg
 			 - [Percolation](https://github.com/Nanodesy/algs4/wiki/Percolation)
 			 - [Analysis of Algorithms](https://github.com/Nanodesy/algs4/wiki/Analysis-of-Algorithms)
 		 - Week 2
-			 - Stacks and Queues
+			 - [Stacks and Queues](https://github.com/Nanodesy/algs4/wiki/Stacks-and-Queues)
 			 - Deques and Randomized Queues
 			 - Elementary Sorts
 		 - Week 3
