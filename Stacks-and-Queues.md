@@ -1,4 +1,4 @@
-# Stacks and Queues
+# [Stacks and Queues](https://github.com/Nanodesy/algs4/issues/9)
 
 ## Question 1. [Queue with two stacks](https://github.com/Nanodesy/algs4/blob/master/Algorithms%2C%20Part%20I/Week%202/Stacks%20and%20Queues/QueueWithTwoStacks.java).
 
