@@ -1,5 +1,4 @@
-
-# Union-Find
+# [Union-Find](https://github.com/Nanodesy/algs4/issues/2)
 
 ## Question 1. [Social network connectivity](https://github.com/Nanodesy/algs4/blob/master/Algorithms%2C%20Part%20I/Week%201/Union-Find/SocialNetworkConnectivity.java).
 
