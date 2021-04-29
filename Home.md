@@ -16,7 +16,7 @@ This wiki contains descriptions of my problem solving and questions from the Alg
 			 - [Deques and Randomized Queues](https://github.com/Nanodesy/algs4/wiki/Deques-and-Randomized-Queues)
 			 - [Elementary Sorts](https://github.com/Nanodesy/algs4/wiki/Elementary-Sorts)
 		 - Week 3
-			 - Mergesort
+			 - [Mergesort](https://github.com/Nanodesy/algs4/wiki/Mergesort)
 			 - Collinear Points
 			 - Quicksort
 		 - Week 4
